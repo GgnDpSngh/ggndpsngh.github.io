@@ -1,0 +1,10 @@
+---
+title:  "LMSpec: A Probabilistic Specification Language for Certifying Language Model Systems"
+collection: publications
+permalink: /publication/oopsla-2027
+date: 2027-10-10
+venue: OOPSLA
+paperurl: 'https://proceedings.mlsys.org/paper_files/paper/2024/file/eb261df4322a8bd0a73093c4d8a0d02d-Paper-Conference.pdf'
+link: 'https://arxiv.org/abs/2512.02966'
+citation: Isha Chaudhary, Vedaant Jain, Avaljot Singh, Kavya Sachdeva, Sayan Ranu, Gagandeep Singh, <b>OOPSLA 2027 </b>, also at PAgE@PLDI 2026.
+---
