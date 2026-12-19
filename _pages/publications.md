@@ -21,9 +21,7 @@ author_profile: true
 <p>Chengxiao Wang, Haoze Wu, Gagandeep Singh, Arxiv 2026.</p>
 
 
-<h3>Lumos: Let there be Language Model System Certification
-  <a href= "https://arxiv.org/abs/2512.02966"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
-<p>Isha Chaudhary, Vedaant Jain, Avaljot Singh, Kavya Sachdeva, Sayan Ranu, Gagandeep Singh, Arxiv 2025.</p>
+
 
 
 
