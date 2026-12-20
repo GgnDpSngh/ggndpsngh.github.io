@@ -88,9 +88,6 @@ author_profile: true
   <a href= "https://jason-vega.github.io/papers/presto.pdf"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Jason Vega, Gagandeep Singh, AI4GOOD@ICML 2026.</p>
 
-<h3>Enforcing Temporal Constraints for LLM Agents
-  <a href= "https://arxiv.org/abs/2512.23738"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
-<p>Adharsh Kamath, Sishen Zhang, Calvin Xu, Shubham Ugare, Gagandeep Singh, Sasa Misailovic, VerifAI@ICLR 2026 <b>(Oral)</b>.</p>
 
 <h3>BEAVER: An Efficient Deterministic LLM Verifier
   <a href= "https://arxiv.org/abs/2512.05439"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
