@@ -6,6 +6,10 @@ author_profile: true
 ---
 <h2> Preprints</h2>
 
+<h3>Incremental Verification of LLM Distributions
+  <a href= "/files/Otter.pdf"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
+<p>Nalin Wadhwa, Brian Kim, David Shu Cheng, Isha Chaudhary, Avaljot Singh, Gagandeep Singh. 2026</p>
+
 <h3>A Nonlinear Abstract Domain for Bayesian Neural Networks
   <a href= "https://arxiv.org/abs/2611.19126"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Qiuhan Gu, Gagandeep Singh. Arxiv 2026</p>
