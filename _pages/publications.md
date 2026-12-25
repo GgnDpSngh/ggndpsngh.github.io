@@ -25,6 +25,10 @@ author_profile: true
   <a href= "https://arxiv.org/abs/2611.19126"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Qiuhan Gu, Gagandeep Singh. Arxiv 2026</p>
 
+<h3>Programmable Distributions of Semantics-Preserving Variants for Evaluating Code Agents
+  <a href= "https://arxiv.org/abs/2608.18389"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
+<p>Hasan Najib Mahmud, Shreya Gupta, Isha Chaudhary, Nathaniel Enis, Ravi Mangal, Gagandeep Singh, Corina Pasareanu. Arxiv 2026</p>
+
 <h3>Revealing Interpretable Failure Modes of VLMs
   <a href= "https://arxiv.org/pdf/2605.12674"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Isha Chaudhary, Vedaant Jain, Kavya Sachdeva, Sayan Ranu, Gagandeep Singh. Arxiv 2026</p>
