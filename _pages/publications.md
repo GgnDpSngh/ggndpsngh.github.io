@@ -6,6 +6,11 @@ author_profile: true
 ---
 <h2> Preprints</h2>
 
+<h3>Don’t Just Flag Errors, Show Models a Way Forward <br> SteerGen: Steering LLM agents with data-temporal policies
+  <a href= "https://arxiv.org/pdf/2612.39241v1"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
+<p>Debangshu Banerjee, Hrishi Sunder, Changming Xu, Gagandeep Singh. Arxiv 2026</p>
+
+
 <h3>Incremental Verification of LLM Distributions
   <a href= "/files/Otter.pdf"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Nalin Wadhwa, Brian Kim, David Shu Cheng, Isha Chaudhary, Avaljot Singh, Gagandeep Singh. 2026</p>
