@@ -15,6 +15,12 @@ author_profile: true
   <a href= "/files/Otter.pdf"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Nalin Wadhwa, Brian Kim, David Shu Cheng, Isha Chaudhary, Avaljot Singh, Gagandeep Singh. 2026</p>
 
+<h3>Fast and Scalable Abstract Interpretation for Deep Neural Networks
+  <a href= "https://arxiv.org/pdf/2611.33259v1"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
+<p>Avaljot Singh, Dushyant Bharadwaj, David Shu Cheng, Yasmin Chandini Sarita, Heng Zhong, Charith Mendis, Gagandeep Singh. Arxiv 2026</p>
+
+
+
 <h3>A Nonlinear Abstract Domain for Bayesian Neural Networks
   <a href= "https://arxiv.org/abs/2611.19126"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a></h3>
 <p>Qiuhan Gu, Gagandeep Singh. Arxiv 2026</p>
